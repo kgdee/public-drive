@@ -1,0 +1,41 @@
+<div
+  class="item-modal text-editor-modal modal hidden"
+  onclick="TextEditorModal.close()"
+>
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <button class="close-btn" onclick="TextEditorModal.close()">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <div class="modal-title">Create new text</div>
+
+    <div class="modal-body">
+      <div class="input-group">
+        <label class="icon-input">
+          <img src="assets/images/file-text.png" />
+          <input type="file" class="hidden" accept="image/*" />
+        </label>
+
+        <input class="name-input" type="text" placeholder="Item name" />
+      </div>
+
+      <textarea
+        spellcheck="false"
+        class="content-input"
+        placeholder="Enter your text here"
+      ></textarea>
+    </div>
+
+    <div class="modal-actions">
+      <button class="button listen-btn" onclick="TextEditorModal.listenText()">
+        Listen
+      </button>
+      <button class="button copy-btn" onclick="TextEditorModal.copyText()">
+        Copy
+      </button>
+      <button class="button submit-btn">Create</button>
+      <button class="button delete-btn hidden" onclick="deleteItem()">
+        Delete
+      </button>
+    </div>
+  </div>
+</div>

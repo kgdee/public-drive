@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Drive</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="/vendor/bootstrap-icons-1.13.2/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="/css/utils.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="home.css" />
+    <script
+      src="/vendor/firebasejs-10.10.0/firebase-app-compat.js"
+      defer
+    ></script>
+    <script
+      src="/vendor/firebasejs-10.10.0/firebase-auth-compat.js"
+      defer
+    ></script>
+    <script
+      src="/vendor/firebasejs-10.10.0/firebase-firestore-compat.js"
+      defer
+    ></script>
+    <script src="/vendor/supabase-js-2/supabase-js@2.js"></script>
+    <script src="/config.js" defer></script>
+    <script src="/js/constants.js" defer></script>
+    <script src="/js/utils.js" defer></script>
+    <script src="/js/db.js" defer></script>
+    <script src="/js/main.js" defer></script>
+    <script src="/js/components-handler.js" defer></script>
+    <script src="/managers/users-manager.js" defer></script>
+    <script src="/managers/items-manager.js" defer></script>
+    <script src="/managers/settings-manager.js" defer></script>
+    <script src="home.js" defer></script>
+  </head>
+  <body
+    class="home-page"
+    data-components="loading-overlay toast navbar avatar item-card selector menu-modal settings-modal folder-editor-modal text-editor-modal profile-modal confirm-modal"
+  >
+    <div class="app">
+      <div data-component-id="navbar"></div>
+
+      <main class="feed-container container">
+        <div class="breadcrumbs"></div>
+
+        <div class="action-bar">
+          <button onclick="TextEditorModal.openCreate()">
+            <i class="bi bi-file-earmark-plus"></i>
+          </button>
+          <button class="hidden" onclick="editItem()">
+            <i class="bi bi-pencil"></i>
+          </button>
+          <button onclick="HomePage.deleteItem()">
+            <i class="bi bi-trash"></i>
+          </button>
+
+          <button onclick="downloadItem()">
+            <i class="bi bi-download"></i>
+          </button>
+        </div>
+
+        <div class="create-items-widget feed-card">
+          <div class="item" onclick="FolderEditorModal.openCreate()">
+            <div class="icon">
+              <i class="bi bi-folder-plus"></i>
+            </div>
+            <div class="info">
+              <div class="title">Create folder</div>
+              <p class="subtitle">Create an empty folder</p>
+            </div>
+          </div>
+          <label class="item">
+            <div class="icon">
+              <i class="bi bi-upload"></i>
+            </div>
+            <div class="info">
+              <div class="title">Upload files</div>
+              <p class="subtitle">Upload and share your files</p>
+            </div>
+            <input
+              type="file"
+              oninput="HomePage.uploadFiles(this.files)"
+              multiple=""
+              hidden
+            />
+          </label>
+        </div>
+
+        <div class="items-grid">
+          <div class="message">Loading items...</div>
+        </div>
+      </main>
+
+      <div data-component-id="menu-modal"></div>
+      <div data-component-id="settings-modal"></div>
+      <div data-component-id="item-modal"></div>
+      <div data-component-id="folder-editor-modal"></div>
+      <div data-component-id="text-editor-modal"></div>
+      <div data-component-id="profile-modal"></div>
+      <div data-component-id="confirm-modal"></div>
+      <div data-component-id="toast"></div>
+      <div data-component-id="loading-overlay"></div>
+    </div>
+  </body>
+</html>

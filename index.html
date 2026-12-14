@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Drive</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link
+      href="/vendor/bootstrap-icons-1.13.2/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/utils.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <style>
+      @scope (.redirect-page) {
+        :scope {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .message {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-size: 1.2rem;
+        }
+
+        .message img {
+          width: 32px;
+          height: 32px;
+          object-fit: contain;
+        }
+
+        .loading-overlay {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="dark-theme">
+    <div class="app container redirect-page">
+      <div class="message"><img src="assets/images/logo.png" /> Loading...</div>
+    </div>
+    <script>
+      window.location.href = "/pages/home/home.html";
+    </script>
+  </body>
+</html>

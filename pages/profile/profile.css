@@ -1,0 +1,121 @@
+@scope (.profile-page) {
+  .profile-banner {
+    position: relative;
+    width: 100%;
+    height: 200px;
+  }
+
+  .profile-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .profile-banner .banner-input {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .profile-card {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .profile-card .details {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .profile-card .info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+  }
+
+  .profile-card .name {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  .profile-card .actions {
+    display: flex;
+    gap: 5px;
+    height: max-content;
+  }
+
+  .tabs-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: var(--color-surface);
+    padding: 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+  }
+
+  .tabs-bar .item-list {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .tabs-bar .item-list .item {
+    color: var(--color-text-muted);
+    padding: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .tabs-bar .item-list .item.active {
+    color: var(--color-primary);
+  }
+
+  .tabs-bar .more-btn {
+    min-width: 50px;
+    height: min-content;
+    padding: 5px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border-radius: 4px;
+  }
+
+  .msg-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: var(--color-bg);
+  }
+
+  .msg-overlay .link {
+    color: var(--color-blue);
+  }
+
+  /* Medium screens (Tablets, up to 768px wide) */
+  @media (max-width: 768px) {
+    .profile-card {
+      flex-direction: column;
+    }
+
+    .profile-card .actions > * {
+      flex: 1;
+    }
+  }
+
+  /* Small screens (Phones, up to 480px wide) */
+  @media (max-width: 480px) {
+    .profile-banner {
+      height: 100px;
+    }
+  }
+}

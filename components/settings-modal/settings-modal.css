@@ -1,0 +1,40 @@
+@scope (.settings-modal) {
+  .item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+  }
+
+  .item .info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .item .title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+
+  .item .desc {
+    font-size: 0.8rem;
+  }
+
+  .item .arrow {
+    font-size: 1.2rem;
+  }
+}

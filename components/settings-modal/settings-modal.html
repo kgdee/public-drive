@@ -1,0 +1,105 @@
+<div class="settings-modal modal hidden" onclick="SettingsModal.close()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <div class="title">Settings</div>
+      <button class="close-btn" onclick="SettingsModal.close()">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+    <div class="modal-body item-list">
+      <!-- Edit Profile -->
+      <div class="item" onclick="ProfileModal.open()">
+        <div class="info">
+          <div class="title">
+            <i class="bi bi-person-circle"></i>
+            <span>Edit Profile</span>
+          </div>
+          <span class="desc">Change photo, bio, and display name</span>
+        </div>
+        <div class="arrow">›</div>
+      </div>
+
+      <!-- Private Account Toggle -->
+      <label class="item" data-setting-id="privateAccount">
+        <div class="info">
+          <div class="title">
+            <i class="bi bi-person-lock"></i>
+            <span>Private Account</span>
+          </div>
+          <span class="desc">Only approved followers can see your posts</span>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" onchange="SettingsManager.toggleSetting('privateAccount')" />
+          <span class="slider"></span>
+        </label>
+      </label>
+
+      <!-- Push Notifications Toggle -->
+      <label class="item" data-setting-id="notifications">
+        <div class="info">
+          <div class="title">
+            <i class="bi bi-bell"></i>
+            <span>Push Notifications</span>
+          </div>
+          <span class="desc"
+            >Get notified about likes, comments, and messages</span
+          >
+        </div>
+        <label class="toggle">
+          <input
+            type="checkbox"
+            checked
+            onchange="SettingsManager.toggleSetting('notifications')"
+          />
+          <span class="slider"></span>
+        </label>
+      </label>
+
+      <!-- Data Saver / Autoplay Toggle -->
+      <label class="item" data-setting-id="dataSaver">
+        <div class="info">
+          <div class="title">
+            <i class="bi bi-lightning"></i>
+            <span>Data Saver Mode</span>
+          </div>
+          <span class="desc"
+            >Reduce video quality and disable media autoplay</span
+          >
+        </div>
+        <label class="toggle">
+          <input type="checkbox" onchange="SettingsManager.toggleSetting('dataSaver')" />
+          <span class="slider"></span>
+        </label>
+      </label>
+
+      <!-- Dark Theme Toggle -->
+      <label class="item" data-setting-id="darkTheme">
+        <div class="info">
+          <div class="title">
+            <i class="bi bi-moon"></i>
+            <span>Dark Theme</span>
+          </div>
+          <span class="desc"
+            >Switch between light and dark mode appearance</span
+          >
+        </div>
+        <label class="toggle">
+          <input type="checkbox" onchange="SettingsManager.toggleSetting('darkTheme')" />
+          <span class="slider"></span>
+        </label>
+      </label>
+
+      <!-- User log out -->
+      <label class="item" onclick="UsersManager.logout()">
+        <div class="info">
+          <div class="title">
+            <i class="bi bi-box-arrow-right"></i>
+            <span>Log out</span>
+          </div>
+        </div>
+
+        <div class="arrow">›</div>
+      </label>
+    </div>
+  </div>
+</div>

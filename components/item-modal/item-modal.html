@@ -1,0 +1,13 @@
+<div class="item-modal modal hidden" onclick="ItemModal.close()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <button class="close-btn" onclick="ItemModal.close()">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <div class="modal-title">Character details</div>
+
+    <div class="modal-body">
+      <my-item-card actions credit></my-item-card>
+      <my-comments-section></my-comments-section>
+    </div>
+  </div>
+</div>

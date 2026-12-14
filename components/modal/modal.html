@@ -1,0 +1,19 @@
+<div class="modal" onclick="this.closest('my-modal').close()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <header class="modal-header">
+      <h2 class="modal-title"></h2>
+
+      <button class="modal-close" onclick="this.closest('my-modal').close()">
+        &times;
+      </button>
+    </header>
+
+    <section class="modal-body">
+      <slot name="body"></slot>
+    </section>
+
+    <footer class="modal-footer">
+      <slot name="footer"></slot>
+    </footer>
+  </div>
+</div>

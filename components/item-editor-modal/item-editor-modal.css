@@ -1,0 +1,25 @@
+.item-editor-modal {
+  .modal-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .input-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+  }
+
+  .input-field .label span {
+    color: var(--color-text-muted);
+  }
+
+  .input-field input,
+  .input-field textarea {
+    width: 100%;
+    padding: 10px;
+  }
+}

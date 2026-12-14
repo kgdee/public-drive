@@ -1,0 +1,21 @@
+<div class="item-editor-modal modal hidden" onclick="ItemEditorModal.close()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <button class="close-btn" onclick="ItemEditorModal.close()">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <div class="modal-title">Create folder</div>
+
+    <div class="modal-body">
+      <label class="input-field name-input">
+        <div class="label">Name</div>
+        <input type="text" name="name" placeholder="Enter folder name" />
+      </label>
+    </div>
+
+    <div class="modal-actions">
+      <button class="button submit-btn" onclick="ItemEditorModal.handleSubmit()">
+        Create
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,29 @@
+<div
+  class="item-modal folder-editor-modal modal hidden"
+  onclick="FolderEditorModal.close()"
+>
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <button class="close-btn" onclick="FolderEditorModal.close()">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <div class="modal-title">Create new folder</div>
+
+    <div class="modal-body">
+      <div class="input-group">
+        <label class="icon-input">
+          <img src="/assets/images/folder.png" />
+          <input type="file" class="hidden" accept="image/*" />
+        </label>
+
+        <input class="name-input" type="text" placeholder="Item name" />
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button class="button submit-btn">Create</button>
+      <button class="button delete-btn hidden" onclick="ItemsManager.deleteItem()">
+        Delete
+      </button>
+    </div>
+  </div>
+</div>

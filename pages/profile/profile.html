@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Character AI</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="/vendor/bootstrap-icons-1.13.2/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="/css/utils.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="profile.css" />
+    <script
+      src="/vendor/firebasejs-10.10.0/firebase-app-compat.js"
+      defer
+    ></script>
+    <script
+      src="/vendor/firebasejs-10.10.0/firebase-auth-compat.js"
+      defer
+    ></script>
+    <script
+      src="/vendor/firebasejs-10.10.0/firebase-firestore-compat.js"
+      defer
+    ></script>
+    <script src="/vendor/supabase-js-2/supabase-js@2.js"></script>
+    <script src="/config.js" defer></script>
+    <script src="/js/constants.js" defer></script>
+    <script src="/js/utils.js" defer></script>
+    <script src="/js/db.js" defer></script>
+    <script src="/js/main.js" defer></script>
+    <script src="/js/components-handler.js" defer></script>
+    <script src="profile.js" defer></script>
+  </head>
+  <body data-components="loading-overlay toast navbar avatar post-card selector menu-modal settings-modal post-editor-modal profile-modal confirm-modal">
+    <div class="app profile-page">
+      <div data-component-id="navbar"></div>
+
+      <main class="container">
+        <div class="profile-banner"></div>
+        <div class="profile-card"></div>
+
+        <div class="tabs-bar">
+          <div class="item-list">
+            <div class="item active">All</div>
+            <div class="item">About</div>
+            <div class="item">Reels</div>
+            <div class="item">Photos</div>
+            <div class="item">Followers</div>
+            <div class="item">More ▾</div>
+          </div>
+
+          <button class="more-btn">•••</button>
+        </div>
+
+        <div class="posts-grid">
+          <div class="message">Loading posts...</div>
+        </div>
+
+        <div class="msg-overlay hidden">
+          User not found.
+          <div class="link" onclick="navigate('home')">Go to Homepage</div>
+        </div>
+      </main>
+
+      <div data-component-id="menu-modal"></div>
+      <div data-component-id="settings-modal"></div>
+      <div data-component-id="post-modal"></div>
+      <div data-component-id="post-editor-modal"></div>
+      <div data-component-id="profile-modal"></div>
+      <div data-component-id="confirm-modal"></div>
+      <div data-component-id="toast"></div>
+      <div data-component-id="loading-overlay"></div>
+    </div>
+  </body>
+</html>

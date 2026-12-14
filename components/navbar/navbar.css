@@ -1,0 +1,26 @@
+.navbar {
+  width: 100%;
+  border-bottom: 1px solid var(--color-border);
+
+  .content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+
+  .logo img {
+    width: 32px;
+    height: 32px;
+  }
+}

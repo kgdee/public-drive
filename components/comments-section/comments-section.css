@@ -1,0 +1,67 @@
+@scope (.comments-section) {
+  :scope {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
+  }
+
+  .comment-list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 120px;
+    overflow-y: auto;
+  }
+
+  .comment-list .message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .comment-list .item {
+    display: flex;
+    gap: 10px;
+  }
+
+  .comment-list .item .title span {
+    color: var(--color-text-muted);
+  }
+
+  .comment-list .item .content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .comment-list .item .actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .comment-list .item .actions > * {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-grow: 0;
+    font-size: 1.1rem;
+    background-color: transparent;
+    color: var(--color-text);
+  }
+
+  .comment-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .comment-input textarea {
+    flex: 1;
+    resize: none;
+    min-height: 50px;
+  }
+}
